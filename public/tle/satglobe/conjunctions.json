@@ -1,464 +1,464 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "socrates-2026-10-02-3c4328845946",
-  "generatedAt": "2026-10-02T12:06:16.000Z",
+  "snapshotId": "socrates-2026-11-30-478efade51c1",
+  "generatedAt": "2026-11-30T14:31:45.000Z",
   "source": {
     "provider": "CelesTrak",
     "rawUrl": "https://celestrak.org/SOCRATES/sort-minRange.csv",
-    "updatedAt": "2026-10-02T12:06:16.000Z",
-    "retrievedAt": "2026-10-02T14:57:13.584Z",
-    "checksum": "3c4328845946e557abb5837f873a26f43ebd1dd3a6e0c869acbb75af4ecfab50"
+    "updatedAt": "2026-11-30T14:31:45.000Z",
+    "retrievedAt": "2026-11-30T20:18:58.045Z",
+    "checksum": "478efade51c1a4780691b7589c7dd6237791b62ec567e87c6b527a2d1e4da185"
   },
   "conjunctions": [
     {
-      "id": "27809d0157b2825ca200e02c",
+      "id": "128ae444f7bb66bc83a71fd7",
       "object1": {
-        "catalogId": "55598",
-        "name": "STARLINK-5756 [P]",
-        "dseDays": 6.456
+        "catalogId": "25575",
+        "name": "ISS (UNITY) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "57469",
-        "name": "STARLINK-30171 [+]",
-        "dseDays": 6.131
+        "catalogId": "101457",
+        "name": "PROGRESS-MS 36 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-07T04:07:15.629Z",
-      "missDistanceKm": 0.018,
-      "relativeSpeedKmS": 1.349,
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
       "maximumProbability": 1,
       "dilutionThreshold": 0
     },
     {
-      "id": "b076ed8c1070170169d3c8f7",
+      "id": "15c07afacd543650d1837d51",
       "object1": {
-        "catalogId": "50192",
-        "name": "STARLINK-3259 [+]",
-        "dseDays": 6.589
+        "catalogId": "49044",
+        "name": "ISS (NAUKA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100418",
-        "name": "STARLINK-37703 [+]",
-        "dseDays": 6.179
+        "catalogId": "100057",
+        "name": "SOYUZ-MS 29 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-07T04:17:55.407Z",
-      "missDistanceKm": 0.018,
-      "relativeSpeedKmS": 11.012,
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
       "maximumProbability": 1,
       "dilutionThreshold": 0
     },
     {
-      "id": "3fd8ff4fa0d6038ed8fe3d0c",
+      "id": "27f2858d0a7c8fe9af1025c5",
       "object1": {
-        "catalogId": "65923",
-        "name": "STARLINK-35484 [+]",
-        "dseDays": 3.958
+        "catalogId": "26700",
+        "name": "ISS (DESTINY) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100053",
-        "name": "STARLINK-37796 [+]",
-        "dseDays": 3.956
+        "catalogId": "100882",
+        "name": "CREW DRAGON 13 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-05T00:25:12.752Z",
-      "missDistanceKm": 0.023,
-      "relativeSpeedKmS": 2.14,
-      "maximumProbability": 0.4106,
-      "dilutionThreshold": 0.006
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "9be18409d975ed1f94b14e31",
+      "id": "309a113590ebb9415ee69576",
       "object1": {
-        "catalogId": "66902",
-        "name": "STARLINK-35983 [+]",
-        "dseDays": 4.28
+        "catalogId": "26700",
+        "name": "ISS (DESTINY) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "89304",
-        "name": "UNKNOWN [-]",
-        "dseDays": 4.909
+        "catalogId": "100057",
+        "name": "SOYUZ-MS 29 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-05T05:04:57.543Z",
-      "missDistanceKm": 0.013,
-      "relativeSpeedKmS": 12.426,
-      "maximumProbability": 0.3631,
-      "dilutionThreshold": 0.004
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "74d2211309c043c9d29ba367",
+      "id": "387e23144c68a2f8550f09dc",
       "object1": {
-        "catalogId": "55598",
-        "name": "STARLINK-5756 [P]",
-        "dseDays": 2.592
+        "catalogId": "26400",
+        "name": "ISS (ZVEZDA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "59357",
-        "name": "STARLINK-31557 [+]",
-        "dseDays": 3.13
+        "catalogId": "100882",
+        "name": "CREW DRAGON 13 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-03T07:23:07.056Z",
-      "missDistanceKm": 0.032,
-      "relativeSpeedKmS": 7.884,
-      "maximumProbability": 0.2504,
-      "dilutionThreshold": 0.009
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "4e089ad181ce17999ca76a91",
+      "id": "485436ccedcad6955c26b34a",
       "object1": {
-        "catalogId": "60922",
-        "name": "STARLINK-32274 [+]",
-        "dseDays": 2.365
+        "catalogId": "25544",
+        "name": "ISS (ZARYA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "63238",
-        "name": "TEVEL2-7 [+]",
-        "dseDays": 2.356
+        "catalogId": "100712",
+        "name": "PROGRESS-MS 35 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-03T00:44:45.215Z",
-      "missDistanceKm": 0.018,
-      "relativeSpeedKmS": 13.712,
-      "maximumProbability": 0.1894,
-      "dilutionThreshold": 0.008
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "73306359ad513411c5ad2893",
+      "id": "4accd3ce379746df2a1d2056",
       "object1": {
-        "catalogId": "62868",
-        "name": "STARLINK-32822 [+]",
-        "dseDays": 7.507
+        "catalogId": "26400",
+        "name": "ISS (ZVEZDA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100423",
-        "name": "STARLINK-37698 [+]",
-        "dseDays": 8.027
+        "catalogId": "101457",
+        "name": "PROGRESS-MS 36 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-08T10:23:37.424Z",
-      "missDistanceKm": 0.049,
-      "relativeSpeedKmS": 0.465,
-      "maximumProbability": 0.142,
-      "dilutionThreshold": 0.012
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "d677a88d475e3a035df8717b",
+      "id": "631e84b0c1bdfc5821387194",
       "object1": {
-        "catalogId": "57023",
-        "name": "OBJECT V [+]",
-        "dseDays": 2.516
+        "catalogId": "25575",
+        "name": "ISS (UNITY) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "66631",
-        "name": "STARLINK-35965 [+]",
-        "dseDays": 2.594
+        "catalogId": "100712",
+        "name": "PROGRESS-MS 35 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-03T13:17:54.217Z",
-      "missDistanceKm": 0.026,
-      "relativeSpeedKmS": 14.048,
-      "maximumProbability": 0.0897,
-      "dilutionThreshold": 0.012
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "8d1b4c03adedd76a1a65994e",
+      "id": "657a46b71bca132563a081f6",
       "object1": {
-        "catalogId": "56397",
-        "name": "STARLINK-6271 [P]",
-        "dseDays": 7.828
+        "catalogId": "49044",
+        "name": "ISS (NAUKA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "62739",
-        "name": "STARLINK-32796 [+]",
-        "dseDays": 8.029
+        "catalogId": "101457",
+        "name": "PROGRESS-MS 36 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-08T18:46:45.901Z",
-      "missDistanceKm": 0.067,
-      "relativeSpeedKmS": 2.982,
-      "maximumProbability": 0.08401,
-      "dilutionThreshold": 0.017
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "91d987b5d1bc1e81721fe444",
+      "id": "7b0d208093dc39b3d5ed7a08",
       "object1": {
-        "catalogId": "58721",
-        "name": "STARLINK-30972 [+]",
-        "dseDays": 4.606
+        "catalogId": "25544",
+        "name": "ISS (ZARYA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100056",
-        "name": "STARLINK-37650 [+]",
-        "dseDays": 4.611
+        "catalogId": "100057",
+        "name": "SOYUZ-MS 29 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-05T03:17:02.363Z",
-      "missDistanceKm": 0.066,
-      "relativeSpeedKmS": 4.779,
-      "maximumProbability": 0.08376,
-      "dilutionThreshold": 0.017
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "ef61f069ddd4d95dd49ea031",
+      "id": "8788e5c5ba423d69241a0dd4",
       "object1": {
-        "catalogId": "68805",
-        "name": "STARLINK-36832 [+]",
-        "dseDays": 6.973
+        "catalogId": "36086",
+        "name": "POISK [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100251",
-        "name": "STARLINK-38168 [+]",
-        "dseDays": 6.718
+        "catalogId": "100057",
+        "name": "SOYUZ-MS 29 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-07T23:13:18.078Z",
-      "missDistanceKm": 0.054,
-      "relativeSpeedKmS": 14.925,
-      "maximumProbability": 0.05715,
-      "dilutionThreshold": 0.032
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "e379508dcf22f825666b1ae4",
+      "id": "8813865b6d144b75cc40fac3",
       "object1": {
-        "catalogId": "64160",
-        "name": "STARLINK-34339 [+]",
-        "dseDays": 7.146
+        "catalogId": "26400",
+        "name": "ISS (ZVEZDA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100013",
-        "name": "STARLINK-37719 [+]",
-        "dseDays": 6.601
+        "catalogId": "100712",
+        "name": "PROGRESS-MS 35 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-07T20:24:46.392Z",
-      "missDistanceKm": 0.052,
-      "relativeSpeedKmS": 15.167,
-      "maximumProbability": 0.05669,
-      "dilutionThreshold": 0.034
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "428bdcb9b4cc67d51783e005",
+      "id": "98f814d9126f8eaca1b001d6",
       "object1": {
-        "catalogId": "69531",
-        "name": "STARLINK-37897 [+]",
-        "dseDays": 7.544
+        "catalogId": "49044",
+        "name": "ISS (NAUKA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100408",
-        "name": "STARLINK-38026 [+]",
-        "dseDays": 7.562
+        "catalogId": "100882",
+        "name": "CREW DRAGON 13 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-08T13:29:54.833Z",
-      "missDistanceKm": 0.08,
-      "relativeSpeedKmS": 7.526,
-      "maximumProbability": 0.05659,
-      "dilutionThreshold": 0.022
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "d0fb8070303e5d7b3dfe0ea3",
+      "id": "9dc16092e87d8df9c3fca0e5",
       "object1": {
-        "catalogId": "69567",
-        "name": "STARLINK-37934 [+]",
-        "dseDays": 5.4
+        "catalogId": "36086",
+        "name": "POISK [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100160",
-        "name": "STARLINK-38198 [+]",
-        "dseDays": 5.661
+        "catalogId": "100882",
+        "name": "CREW DRAGON 13 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-06T11:14:36.241Z",
-      "missDistanceKm": 0.084,
-      "relativeSpeedKmS": 0.615,
-      "maximumProbability": 0.05649,
-      "dilutionThreshold": 0.021
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "c4824ca7c4fc7e97c6f9c8a4",
+      "id": "a14b0c82279ba0c4775a2842",
       "object1": {
-        "catalogId": "65916",
-        "name": "STARLINK-35521 [+]",
-        "dseDays": 3.762
+        "catalogId": "49044",
+        "name": "ISS (NAUKA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100055",
-        "name": "STARLINK-37605 [+]",
-        "dseDays": 4.281
+        "catalogId": "100712",
+        "name": "PROGRESS-MS 35 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-04T19:28:40.395Z",
-      "missDistanceKm": 0.085,
-      "relativeSpeedKmS": 2.065,
-      "maximumProbability": 0.05541,
-      "dilutionThreshold": 0.021
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "5c720cd8e48f3a455f35a78b",
+      "id": "a5a62c62412c19863fe43e4a",
       "object1": {
-        "catalogId": "69568",
-        "name": "STARLINK-37938 [+]",
-        "dseDays": 7.781
+        "catalogId": "36086",
+        "name": "POISK [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100151",
-        "name": "STARLINK-38173 [+]",
-        "dseDays": 8.173
+        "catalogId": "100712",
+        "name": "PROGRESS-MS 35 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-08T20:20:21.868Z",
-      "missDistanceKm": 0.086,
-      "relativeSpeedKmS": 0.616,
-      "maximumProbability": 0.05421,
-      "dilutionThreshold": 0.021
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "2714e493564a09f81f38c545",
+      "id": "a6e666bff203c2d58f85bcfe",
       "object1": {
-        "catalogId": "66288",
-        "name": "STARLINK-34896 [+]",
-        "dseDays": 3.207
+        "catalogId": "36086",
+        "name": "POISK [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100040",
-        "name": "STARLINK-37714 [+]",
-        "dseDays": 3.208
+        "catalogId": "101457",
+        "name": "PROGRESS-MS 36 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-03T17:40:08.102Z",
-      "missDistanceKm": 0.087,
-      "relativeSpeedKmS": 0.488,
-      "maximumProbability": 0.0531,
-      "dilutionThreshold": 0.021
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "22f034539780a2f32461ece4",
+      "id": "b405a6c9096a32d97264b19d",
       "object1": {
-        "catalogId": "49740",
-        "name": "STARLINK-3226 [+]",
-        "dseDays": 5.994
+        "catalogId": "26400",
+        "name": "ISS (ZVEZDA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100440",
-        "name": "STARLINK-38204 [+]",
-        "dseDays": 5.803
+        "catalogId": "100057",
+        "name": "SOYUZ-MS 29 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-07T01:16:24.688Z",
-      "missDistanceKm": 0.072,
-      "relativeSpeedKmS": 12.078,
-      "maximumProbability": 0.05294,
-      "dilutionThreshold": 0.026
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "e3253ce101551f2f388ed611",
+      "id": "c20f5c8451b555d589249b92",
       "object1": {
-        "catalogId": "67667",
-        "name": "STARLINK-36622 [+]",
-        "dseDays": 6.713
+        "catalogId": "25544",
+        "name": "ISS (ZARYA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100319",
-        "name": "STARLINK-38294 [+]",
-        "dseDays": 6.892
+        "catalogId": "101457",
+        "name": "PROGRESS-MS 36 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-07T18:36:02.155Z",
-      "missDistanceKm": 0.056,
-      "relativeSpeedKmS": 15.015,
-      "maximumProbability": 0.05197,
-      "dilutionThreshold": 0.034
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "e15d5a282b46ef1a27f55c02",
+      "id": "c2c17943ac38d83828737b3c",
       "object1": {
-        "catalogId": "58469",
-        "name": "ION SCV-015 [+]",
-        "dseDays": 3.589
+        "catalogId": "25575",
+        "name": "ISS (UNITY) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "63042",
-        "name": "STARLINK-32795 [+]",
-        "dseDays": 3.845
+        "catalogId": "100057",
+        "name": "SOYUZ-MS 29 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-04T21:06:04.344Z",
-      "missDistanceKm": 0.048,
-      "relativeSpeedKmS": 5.832,
-      "maximumProbability": 0.04952,
-      "dilutionThreshold": 0.012
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "4c51dc54d405233df2417791",
+      "id": "d863a285cb1febf1b3090905",
       "object1": {
-        "catalogId": "43711",
-        "name": "SHIYAN-6 01 (SY-6 01) [+]",
-        "dseDays": 7.535
+        "catalogId": "26700",
+        "name": "ISS (DESTINY) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "67722",
-        "name": "STARLINK-36796 [+]",
-        "dseDays": 8.108
+        "catalogId": "101457",
+        "name": "PROGRESS-MS 36 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-08T20:05:00.513Z",
-      "missDistanceKm": 0.05,
-      "relativeSpeedKmS": 4.981,
-      "maximumProbability": 0.04677,
-      "dilutionThreshold": 0.013
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "1f4abf6a980e187233c177ef",
+      "id": "db6b50674f0b6c68d1d80813",
       "object1": {
-        "catalogId": "64485",
-        "name": "STARLINK-34409 [+]",
-        "dseDays": 6.566
+        "catalogId": "26700",
+        "name": "ISS (DESTINY) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100049",
-        "name": "STARLINK-37848 [+]",
-        "dseDays": 6.688
+        "catalogId": "100712",
+        "name": "PROGRESS-MS 35 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-07T12:09:28.774Z",
-      "missDistanceKm": 0.09,
-      "relativeSpeedKmS": 6.862,
-      "maximumProbability": 0.04545,
-      "dilutionThreshold": 0.024
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "8f0baaf8a6bb08d549a90103",
+      "id": "e0f82cabc75d429bc619061d",
       "object1": {
-        "catalogId": "45212",
-        "name": "STARLINK-1231 [P]",
-        "dseDays": 3.111
+        "catalogId": "25544",
+        "name": "ISS (ZARYA) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "60260",
-        "name": "STARLINK-32125 [+]",
-        "dseDays": 3.043
+        "catalogId": "100882",
+        "name": "CREW DRAGON 13 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-04T01:09:34.567Z",
-      "missDistanceKm": 0.097,
-      "relativeSpeedKmS": 3.635,
-      "maximumProbability": 0.04229,
-      "dilutionThreshold": 0.024
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "cf76af96358aa8e77af2c18f",
+      "id": "f01a967d65b571c58912db3c",
       "object1": {
-        "catalogId": "53224",
-        "name": "STARLINK-4356 [+]",
-        "dseDays": 4.16
+        "catalogId": "25575",
+        "name": "ISS (UNITY) [+]",
+        "dseDays": 1.982
       },
       "object2": {
-        "catalogId": "100170",
-        "name": "STARLINK-38217 [+]",
-        "dseDays": 4.225
+        "catalogId": "100882",
+        "name": "CREW DRAGON 13 [+]",
+        "dseDays": 1.982
       },
-      "timeOfClosestApproach": "2026-10-04T20:32:23.536Z",
-      "missDistanceKm": 0.099,
-      "relativeSpeedKmS": 2.916,
-      "maximumProbability": 0.04082,
-      "dilutionThreshold": 0.024
+      "timeOfClosestApproach": "2026-11-30T20:39:09.599Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     },
     {
-      "id": "98bc9a45ef6e7372d8977312",
+      "id": "1668d836a34570350350e0e6",
       "object1": {
-        "catalogId": "59962",
-        "name": "STARLINK-31980 [+]",
-        "dseDays": 3.892
+        "catalogId": "26700",
+        "name": "ISS (DESTINY) [+]",
+        "dseDays": 2.014
       },
       "object2": {
-        "catalogId": "100480",
-        "name": "STARLINK-37939 [+]",
-        "dseDays": 3.696
+        "catalogId": "100712",
+        "name": "PROGRESS-MS 35 [+]",
+        "dseDays": 2.014
       },
-      "timeOfClosestApproach": "2026-10-04T09:20:40.721Z",
-      "missDistanceKm": 0.103,
-      "relativeSpeedKmS": 0.439,
-      "maximumProbability": 0.03887,
-      "dilutionThreshold": 0.025
+      "timeOfClosestApproach": "2026-11-30T21:25:03.641Z",
+      "missDistanceKm": 0,
+      "relativeSpeedKmS": 0,
+      "maximumProbability": 1,
+      "dilutionThreshold": 0
     }
   ]
 }
