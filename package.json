@@ -207,7 +207,7 @@
     "material-icons": "^1.13.12",
     "new-github-issue-url": "^1.0.0",
     "openmeteo": "^1.2.0",
-    "papaparse": "^5.7.0",
+    "papaparse": "^5.7.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "requestidlecallback-polyfill": "^1.0.2",
