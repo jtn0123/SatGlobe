@@ -1,464 +1,464 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "socrates-2026-10-02-3c4328845946",
-  "generatedAt": "2026-10-02T12:06:16.000Z",
+  "snapshotId": "socrates-2026-12-21-077d2cc9eb08",
+  "generatedAt": "2026-12-21T14:05:21.000Z",
   "source": {
     "provider": "CelesTrak",
     "rawUrl": "https://celestrak.org/SOCRATES/sort-minRange.csv",
-    "updatedAt": "2026-10-02T12:06:16.000Z",
-    "retrievedAt": "2026-10-02T14:57:13.584Z",
-    "checksum": "3c4328845946e557abb5837f873a26f43ebd1dd3a6e0c869acbb75af4ecfab50"
+    "updatedAt": "2026-12-21T14:05:21.000Z",
+    "retrievedAt": "2026-12-21T16:56:38.719Z",
+    "checksum": "077d2cc9eb0842d7921cebf2eed60a85e79fac14ca571ebe6551e985a6f3c410"
   },
   "conjunctions": [
     {
-      "id": "27809d0157b2825ca200e02c",
+      "id": "1045d8f6703f94bb7da22c24",
       "object1": {
-        "catalogId": "55598",
-        "name": "STARLINK-5756 [P]",
-        "dseDays": 6.456
+        "catalogId": "67874",
+        "name": "STARLINK-36730 [+]",
+        "dseDays": 5.223
       },
       "object2": {
-        "catalogId": "57469",
-        "name": "STARLINK-30171 [+]",
-        "dseDays": 6.131
+        "catalogId": "100413",
+        "name": "STARLINK-38012 [+]",
+        "dseDays": 5.426
       },
-      "timeOfClosestApproach": "2026-10-07T04:07:15.629Z",
-      "missDistanceKm": 0.018,
-      "relativeSpeedKmS": 1.349,
+      "timeOfClosestApproach": "2026-12-25T19:43:02.828Z",
+      "missDistanceKm": 0.016,
+      "relativeSpeedKmS": 6.895,
       "maximumProbability": 1,
       "dilutionThreshold": 0
     },
     {
-      "id": "b076ed8c1070170169d3c8f7",
+      "id": "b7cb0086a76b0306d74c2a9a",
       "object1": {
-        "catalogId": "50192",
-        "name": "STARLINK-3259 [+]",
-        "dseDays": 6.589
+        "catalogId": "65079",
+        "name": "STARLINK-34634 [+]",
+        "dseDays": 5.881
       },
       "object2": {
-        "catalogId": "100418",
-        "name": "STARLINK-37703 [+]",
-        "dseDays": 6.179
+        "catalogId": "100487",
+        "name": "STARLINK-37960 [+]",
+        "dseDays": 5.746
       },
-      "timeOfClosestApproach": "2026-10-07T04:17:55.407Z",
-      "missDistanceKm": 0.018,
-      "relativeSpeedKmS": 11.012,
-      "maximumProbability": 1,
-      "dilutionThreshold": 0
+      "timeOfClosestApproach": "2026-12-26T06:53:47.550Z",
+      "missDistanceKm": 0.02,
+      "relativeSpeedKmS": 4.811,
+      "maximumProbability": 0.4774,
+      "dilutionThreshold": 0.003
     },
     {
-      "id": "3fd8ff4fa0d6038ed8fe3d0c",
+      "id": "4f0a7e0e6355b5afaa016d10",
       "object1": {
-        "catalogId": "65923",
-        "name": "STARLINK-35484 [+]",
-        "dseDays": 3.958
+        "catalogId": "67738",
+        "name": "STARLINK-36327 [+]",
+        "dseDays": 6.085
       },
       "object2": {
-        "catalogId": "100053",
-        "name": "STARLINK-37796 [+]",
-        "dseDays": 3.956
+        "catalogId": "100265",
+        "name": "STARLINK-38280 [+]",
+        "dseDays": 6.085
       },
-      "timeOfClosestApproach": "2026-10-05T00:25:12.752Z",
-      "missDistanceKm": 0.023,
-      "relativeSpeedKmS": 2.14,
-      "maximumProbability": 0.4106,
-      "dilutionThreshold": 0.006
-    },
-    {
-      "id": "9be18409d975ed1f94b14e31",
-      "object1": {
-        "catalogId": "66902",
-        "name": "STARLINK-35983 [+]",
-        "dseDays": 4.28
-      },
-      "object2": {
-        "catalogId": "89304",
-        "name": "UNKNOWN [-]",
-        "dseDays": 4.909
-      },
-      "timeOfClosestApproach": "2026-10-05T05:04:57.543Z",
-      "missDistanceKm": 0.013,
-      "relativeSpeedKmS": 12.426,
-      "maximumProbability": 0.3631,
-      "dilutionThreshold": 0.004
-    },
-    {
-      "id": "74d2211309c043c9d29ba367",
-      "object1": {
-        "catalogId": "55598",
-        "name": "STARLINK-5756 [P]",
-        "dseDays": 2.592
-      },
-      "object2": {
-        "catalogId": "59357",
-        "name": "STARLINK-31557 [+]",
-        "dseDays": 3.13
-      },
-      "timeOfClosestApproach": "2026-10-03T07:23:07.056Z",
-      "missDistanceKm": 0.032,
-      "relativeSpeedKmS": 7.884,
-      "maximumProbability": 0.2504,
-      "dilutionThreshold": 0.009
-    },
-    {
-      "id": "4e089ad181ce17999ca76a91",
-      "object1": {
-        "catalogId": "60922",
-        "name": "STARLINK-32274 [+]",
-        "dseDays": 2.365
-      },
-      "object2": {
-        "catalogId": "63238",
-        "name": "TEVEL2-7 [+]",
-        "dseDays": 2.356
-      },
-      "timeOfClosestApproach": "2026-10-03T00:44:45.215Z",
-      "missDistanceKm": 0.018,
-      "relativeSpeedKmS": 13.712,
-      "maximumProbability": 0.1894,
+      "timeOfClosestApproach": "2026-12-26T11:47:01.581Z",
+      "missDistanceKm": 0.029,
+      "relativeSpeedKmS": 0.645,
+      "maximumProbability": 0.305,
       "dilutionThreshold": 0.008
     },
     {
-      "id": "73306359ad513411c5ad2893",
+      "id": "a67de101d30b87d47e0ccef7",
       "object1": {
-        "catalogId": "62868",
-        "name": "STARLINK-32822 [+]",
-        "dseDays": 7.507
+        "catalogId": "43877",
+        "name": "KANOPUS-V 6 [+]",
+        "dseDays": 1.238
       },
       "object2": {
-        "catalogId": "100423",
-        "name": "STARLINK-37698 [+]",
-        "dseDays": 8.027
+        "catalogId": "51778",
+        "name": "STARLINK-3615 [+]",
+        "dseDays": 1.857
       },
-      "timeOfClosestApproach": "2026-10-08T10:23:37.424Z",
-      "missDistanceKm": 0.049,
-      "relativeSpeedKmS": 0.465,
-      "maximumProbability": 0.142,
+      "timeOfClosestApproach": "2026-12-21T21:11:43.141Z",
+      "missDistanceKm": 0.014,
+      "relativeSpeedKmS": 14.764,
+      "maximumProbability": 0.2596,
+      "dilutionThreshold": 0.007
+    },
+    {
+      "id": "7510a32d58d0169d17dcf4a1",
+      "object1": {
+        "catalogId": "68509",
+        "name": "STARLINK-36292 [+]",
+        "dseDays": 6.951
+      },
+      "object2": {
+        "catalogId": "100300",
+        "name": "STARLINK-37874 [+]",
+        "dseDays": 7.476
+      },
+      "timeOfClosestApproach": "2026-12-27T07:52:14.364Z",
+      "missDistanceKm": 0.04,
+      "relativeSpeedKmS": 4.369,
+      "maximumProbability": 0.1866,
+      "dilutionThreshold": 0.011
+    },
+    {
+      "id": "1c09ab737232e372904ae155",
+      "object1": {
+        "catalogId": "58841",
+        "name": "STARLINK-31236 [+]",
+        "dseDays": 5.125
+      },
+      "object2": {
+        "catalogId": "100432",
+        "name": "STARLINK-37668 [+]",
+        "dseDays": 5.329
+      },
+      "timeOfClosestApproach": "2026-12-25T17:19:43.578Z",
+      "missDistanceKm": 0.042,
+      "relativeSpeedKmS": 7.199,
+      "maximumProbability": 0.1721,
       "dilutionThreshold": 0.012
     },
     {
-      "id": "d677a88d475e3a035df8717b",
+      "id": "12b8b7bac5eb96459417cd44",
       "object1": {
-        "catalogId": "57023",
-        "name": "OBJECT V [+]",
-        "dseDays": 2.516
+        "catalogId": "45794",
+        "name": "GAOFEN-9 03 [+]",
+        "dseDays": 5.197
       },
       "object2": {
-        "catalogId": "66631",
-        "name": "STARLINK-35965 [+]",
-        "dseDays": 2.594
+        "catalogId": "64862",
+        "name": "STARLINK-34684 [+]",
+        "dseDays": 6.38
       },
-      "timeOfClosestApproach": "2026-10-03T13:17:54.217Z",
-      "missDistanceKm": 0.026,
-      "relativeSpeedKmS": 14.048,
-      "maximumProbability": 0.0897,
-      "dilutionThreshold": 0.012
+      "timeOfClosestApproach": "2026-12-25T20:47:17.940Z",
+      "missDistanceKm": 0.023,
+      "relativeSpeedKmS": 8.773,
+      "maximumProbability": 0.1658,
+      "dilutionThreshold": 0.007
     },
     {
-      "id": "8d1b4c03adedd76a1a65994e",
+      "id": "9ebbc070c74644091021a360",
       "object1": {
-        "catalogId": "56397",
-        "name": "STARLINK-6271 [P]",
-        "dseDays": 7.828
-      },
-      "object2": {
-        "catalogId": "62739",
-        "name": "STARLINK-32796 [+]",
-        "dseDays": 8.029
-      },
-      "timeOfClosestApproach": "2026-10-08T18:46:45.901Z",
-      "missDistanceKm": 0.067,
-      "relativeSpeedKmS": 2.982,
-      "maximumProbability": 0.08401,
-      "dilutionThreshold": 0.017
-    },
-    {
-      "id": "91d987b5d1bc1e81721fe444",
-      "object1": {
-        "catalogId": "58721",
-        "name": "STARLINK-30972 [+]",
-        "dseDays": 4.606
-      },
-      "object2": {
-        "catalogId": "100056",
-        "name": "STARLINK-37650 [+]",
-        "dseDays": 4.611
-      },
-      "timeOfClosestApproach": "2026-10-05T03:17:02.363Z",
-      "missDistanceKm": 0.066,
-      "relativeSpeedKmS": 4.779,
-      "maximumProbability": 0.08376,
-      "dilutionThreshold": 0.017
-    },
-    {
-      "id": "ef61f069ddd4d95dd49ea031",
-      "object1": {
-        "catalogId": "68805",
-        "name": "STARLINK-36832 [+]",
-        "dseDays": 6.973
-      },
-      "object2": {
-        "catalogId": "100251",
-        "name": "STARLINK-38168 [+]",
-        "dseDays": 6.718
-      },
-      "timeOfClosestApproach": "2026-10-07T23:13:18.078Z",
-      "missDistanceKm": 0.054,
-      "relativeSpeedKmS": 14.925,
-      "maximumProbability": 0.05715,
-      "dilutionThreshold": 0.032
-    },
-    {
-      "id": "e379508dcf22f825666b1ae4",
-      "object1": {
-        "catalogId": "64160",
-        "name": "STARLINK-34339 [+]",
-        "dseDays": 7.146
-      },
-      "object2": {
-        "catalogId": "100013",
-        "name": "STARLINK-37719 [+]",
-        "dseDays": 6.601
-      },
-      "timeOfClosestApproach": "2026-10-07T20:24:46.392Z",
-      "missDistanceKm": 0.052,
-      "relativeSpeedKmS": 15.167,
-      "maximumProbability": 0.05669,
-      "dilutionThreshold": 0.034
-    },
-    {
-      "id": "428bdcb9b4cc67d51783e005",
-      "object1": {
-        "catalogId": "69531",
-        "name": "STARLINK-37897 [+]",
-        "dseDays": 7.544
-      },
-      "object2": {
-        "catalogId": "100408",
-        "name": "STARLINK-38026 [+]",
-        "dseDays": 7.562
-      },
-      "timeOfClosestApproach": "2026-10-08T13:29:54.833Z",
-      "missDistanceKm": 0.08,
-      "relativeSpeedKmS": 7.526,
-      "maximumProbability": 0.05659,
-      "dilutionThreshold": 0.022
-    },
-    {
-      "id": "d0fb8070303e5d7b3dfe0ea3",
-      "object1": {
-        "catalogId": "69567",
-        "name": "STARLINK-37934 [+]",
-        "dseDays": 5.4
-      },
-      "object2": {
-        "catalogId": "100160",
-        "name": "STARLINK-38198 [+]",
-        "dseDays": 5.661
-      },
-      "timeOfClosestApproach": "2026-10-06T11:14:36.241Z",
-      "missDistanceKm": 0.084,
-      "relativeSpeedKmS": 0.615,
-      "maximumProbability": 0.05649,
-      "dilutionThreshold": 0.021
-    },
-    {
-      "id": "c4824ca7c4fc7e97c6f9c8a4",
-      "object1": {
-        "catalogId": "65916",
-        "name": "STARLINK-35521 [+]",
-        "dseDays": 3.762
+        "catalogId": "58723",
+        "name": "STARLINK-31033 [+]",
+        "dseDays": 4.736
       },
       "object2": {
         "catalogId": "100055",
         "name": "STARLINK-37605 [+]",
-        "dseDays": 4.281
+        "dseDays": 5.002
       },
-      "timeOfClosestApproach": "2026-10-04T19:28:40.395Z",
-      "missDistanceKm": 0.085,
-      "relativeSpeedKmS": 2.065,
-      "maximumProbability": 0.05541,
-      "dilutionThreshold": 0.021
-    },
-    {
-      "id": "5c720cd8e48f3a455f35a78b",
-      "object1": {
-        "catalogId": "69568",
-        "name": "STARLINK-37938 [+]",
-        "dseDays": 7.781
-      },
-      "object2": {
-        "catalogId": "100151",
-        "name": "STARLINK-38173 [+]",
-        "dseDays": 8.173
-      },
-      "timeOfClosestApproach": "2026-10-08T20:20:21.868Z",
-      "missDistanceKm": 0.086,
-      "relativeSpeedKmS": 0.616,
-      "maximumProbability": 0.05421,
-      "dilutionThreshold": 0.021
-    },
-    {
-      "id": "2714e493564a09f81f38c545",
-      "object1": {
-        "catalogId": "66288",
-        "name": "STARLINK-34896 [+]",
-        "dseDays": 3.207
-      },
-      "object2": {
-        "catalogId": "100040",
-        "name": "STARLINK-37714 [+]",
-        "dseDays": 3.208
-      },
-      "timeOfClosestApproach": "2026-10-03T17:40:08.102Z",
-      "missDistanceKm": 0.087,
-      "relativeSpeedKmS": 0.488,
-      "maximumProbability": 0.0531,
-      "dilutionThreshold": 0.021
-    },
-    {
-      "id": "22f034539780a2f32461ece4",
-      "object1": {
-        "catalogId": "49740",
-        "name": "STARLINK-3226 [+]",
-        "dseDays": 5.994
-      },
-      "object2": {
-        "catalogId": "100440",
-        "name": "STARLINK-38204 [+]",
-        "dseDays": 5.803
-      },
-      "timeOfClosestApproach": "2026-10-07T01:16:24.688Z",
-      "missDistanceKm": 0.072,
-      "relativeSpeedKmS": 12.078,
-      "maximumProbability": 0.05294,
-      "dilutionThreshold": 0.026
-    },
-    {
-      "id": "e3253ce101551f2f388ed611",
-      "object1": {
-        "catalogId": "67667",
-        "name": "STARLINK-36622 [+]",
-        "dseDays": 6.713
-      },
-      "object2": {
-        "catalogId": "100319",
-        "name": "STARLINK-38294 [+]",
-        "dseDays": 6.892
-      },
-      "timeOfClosestApproach": "2026-10-07T18:36:02.155Z",
-      "missDistanceKm": 0.056,
-      "relativeSpeedKmS": 15.015,
-      "maximumProbability": 0.05197,
-      "dilutionThreshold": 0.034
-    },
-    {
-      "id": "e15d5a282b46ef1a27f55c02",
-      "object1": {
-        "catalogId": "58469",
-        "name": "ION SCV-015 [+]",
-        "dseDays": 3.589
-      },
-      "object2": {
-        "catalogId": "63042",
-        "name": "STARLINK-32795 [+]",
-        "dseDays": 3.845
-      },
-      "timeOfClosestApproach": "2026-10-04T21:06:04.344Z",
-      "missDistanceKm": 0.048,
-      "relativeSpeedKmS": 5.832,
-      "maximumProbability": 0.04952,
+      "timeOfClosestApproach": "2026-12-25T02:31:24.064Z",
+      "missDistanceKm": 0.044,
+      "relativeSpeedKmS": 4.777,
+      "maximumProbability": 0.1631,
       "dilutionThreshold": 0.012
     },
     {
-      "id": "4c51dc54d405233df2417791",
+      "id": "d7546fdfcfb19f9843fbfbee",
       "object1": {
-        "catalogId": "43711",
-        "name": "SHIYAN-6 01 (SY-6 01) [+]",
-        "dseDays": 7.535
+        "catalogId": "58097",
+        "name": "STARLINK-30594 [+]",
+        "dseDays": 5.88
       },
       "object2": {
-        "catalogId": "67722",
-        "name": "STARLINK-36796 [+]",
-        "dseDays": 8.108
+        "catalogId": "100029",
+        "name": "STARLINK-37610 [+]",
+        "dseDays": 5.812
       },
-      "timeOfClosestApproach": "2026-10-08T20:05:00.513Z",
-      "missDistanceKm": 0.05,
-      "relativeSpeedKmS": 4.981,
-      "maximumProbability": 0.04677,
-      "dilutionThreshold": 0.013
+      "timeOfClosestApproach": "2026-12-26T01:42:31.487Z",
+      "missDistanceKm": 0.045,
+      "relativeSpeedKmS": 2.132,
+      "maximumProbability": 0.1628,
+      "dilutionThreshold": 0.012
     },
     {
-      "id": "1f4abf6a980e187233c177ef",
+      "id": "3d8222b97a2bbceff3549e49",
       "object1": {
-        "catalogId": "64485",
-        "name": "STARLINK-34409 [+]",
-        "dseDays": 6.566
+        "catalogId": "47157",
+        "name": "STARLINK-1871 [P]",
+        "dseDays": 6.778
       },
       "object2": {
-        "catalogId": "100049",
-        "name": "STARLINK-37848 [+]",
-        "dseDays": 6.688
+        "catalogId": "60125",
+        "name": "STARLINK-11160 [+]",
+        "dseDays": 6.926
       },
-      "timeOfClosestApproach": "2026-10-07T12:09:28.774Z",
-      "missDistanceKm": 0.09,
-      "relativeSpeedKmS": 6.862,
-      "maximumProbability": 0.04545,
-      "dilutionThreshold": 0.024
+      "timeOfClosestApproach": "2026-12-27T08:21:42.074Z",
+      "missDistanceKm": 0.041,
+      "relativeSpeedKmS": 11.115,
+      "maximumProbability": 0.1575,
+      "dilutionThreshold": 0.014
     },
     {
-      "id": "8f0baaf8a6bb08d549a90103",
+      "id": "1df21f3058e896227750d10f",
       "object1": {
-        "catalogId": "45212",
-        "name": "STARLINK-1231 [P]",
-        "dseDays": 3.111
+        "catalogId": "63833",
+        "name": "HERMES-4 [+]",
+        "dseDays": 5.3
       },
       "object2": {
-        "catalogId": "60260",
-        "name": "STARLINK-32125 [+]",
-        "dseDays": 3.043
+        "catalogId": "65397",
+        "name": "STARLINK-34940 [+]",
+        "dseDays": 5.106
       },
-      "timeOfClosestApproach": "2026-10-04T01:09:34.567Z",
-      "missDistanceKm": 0.097,
-      "relativeSpeedKmS": 3.635,
-      "maximumProbability": 0.04229,
-      "dilutionThreshold": 0.024
+      "timeOfClosestApproach": "2026-12-25T17:27:47.292Z",
+      "missDistanceKm": 0.027,
+      "relativeSpeedKmS": 3.718,
+      "maximumProbability": 0.1432,
+      "dilutionThreshold": 0.007
     },
     {
-      "id": "cf76af96358aa8e77af2c18f",
+      "id": "daf7a002e3668c04331b932c",
+      "object1": {
+        "catalogId": "52834",
+        "name": "STARLINK-4108 [+]",
+        "dseDays": 4.724
+      },
+      "object2": {
+        "catalogId": "57393",
+        "name": "ELECTRON KICK STAGE R/B [-]",
+        "dseDays": 4.629
+      },
+      "timeOfClosestApproach": "2026-12-25T05:28:53.125Z",
+      "missDistanceKm": 0.021,
+      "relativeSpeedKmS": 14.77,
+      "maximumProbability": 0.1265,
+      "dilutionThreshold": 0.011
+    },
+    {
+      "id": "e41cb2d6cfa11e6df72628ac",
+      "object1": {
+        "catalogId": "64165",
+        "name": "STARLINK-33793 [+]",
+        "dseDays": 7.553
+      },
+      "object2": {
+        "catalogId": "100260",
+        "name": "STARLINK-38232 [+]",
+        "dseDays": 7.096
+      },
+      "timeOfClosestApproach": "2026-12-27T15:35:01.205Z",
+      "missDistanceKm": 0.055,
+      "relativeSpeedKmS": 0.403,
+      "maximumProbability": 0.1188,
+      "dilutionThreshold": 0.014
+    },
+    {
+      "id": "09c15c64782d7426a90ac473",
+      "object1": {
+        "catalogId": "56290",
+        "name": "STARLINK-30103 [+]",
+        "dseDays": 3.574
+      },
+      "object2": {
+        "catalogId": "67291",
+        "name": "QMR-KWT-2 (RS95S) [+]",
+        "dseDays": 3.503
+      },
+      "timeOfClosestApproach": "2026-12-23T23:07:07.427Z",
+      "missDistanceKm": 0.029,
+      "relativeSpeedKmS": 9.131,
+      "maximumProbability": 0.1143,
+      "dilutionThreshold": 0.009
+    },
+    {
+      "id": "294571f254adcb87346ec17d",
+      "object1": {
+        "catalogId": "49752",
+        "name": "STARLINK-3209 [+]",
+        "dseDays": 4.734
+      },
+      "object2": {
+        "catalogId": "100274",
+        "name": "STARLINK-37696 [+]",
+        "dseDays": 4.352
+      },
+      "timeOfClosestApproach": "2026-12-24T21:49:49.824Z",
+      "missDistanceKm": 0.056,
+      "relativeSpeedKmS": 7.116,
+      "maximumProbability": 0.1079,
+      "dilutionThreshold": 0.015
+    },
+    {
+      "id": "43859091b565382073b3c483",
       "object1": {
         "catalogId": "53224",
         "name": "STARLINK-4356 [+]",
-        "dseDays": 4.16
+        "dseDays": 5.335
       },
       "object2": {
         "catalogId": "100170",
         "name": "STARLINK-38217 [+]",
-        "dseDays": 4.225
+        "dseDays": 5.073
       },
-      "timeOfClosestApproach": "2026-10-04T20:32:23.536Z",
-      "missDistanceKm": 0.099,
+      "timeOfClosestApproach": "2026-12-25T10:11:58.865Z",
+      "missDistanceKm": 0.063,
       "relativeSpeedKmS": 2.916,
-      "maximumProbability": 0.04082,
-      "dilutionThreshold": 0.024
+      "maximumProbability": 0.09194,
+      "dilutionThreshold": 0.016
     },
     {
-      "id": "98bc9a45ef6e7372d8977312",
+      "id": "d080b35c7d0f5f7e94c3716d",
       "object1": {
-        "catalogId": "59962",
-        "name": "STARLINK-31980 [+]",
-        "dseDays": 3.892
+        "catalogId": "66627",
+        "name": "STARLINK-35904 [+]",
+        "dseDays": 6.727
       },
       "object2": {
-        "catalogId": "100480",
-        "name": "STARLINK-37939 [+]",
-        "dseDays": 3.696
+        "catalogId": "100051",
+        "name": "STARLINK-37677 [+]",
+        "dseDays": 7.048
       },
-      "timeOfClosestApproach": "2026-10-04T09:20:40.721Z",
-      "missDistanceKm": 0.103,
-      "relativeSpeedKmS": 0.439,
-      "maximumProbability": 0.03887,
+      "timeOfClosestApproach": "2026-12-27T04:05:32.464Z",
+      "missDistanceKm": 0.063,
+      "relativeSpeedKmS": 4.575,
+      "maximumProbability": 0.09029,
+      "dilutionThreshold": 0.016
+    },
+    {
+      "id": "f93e30ed7616100e68b8cee3",
+      "object1": {
+        "catalogId": "59380",
+        "name": "STARLINK-31680 [+]",
+        "dseDays": 6.754
+      },
+      "object2": {
+        "catalogId": "100036",
+        "name": "STARLINK-37560 [+]",
+        "dseDays": 6.632
+      },
+      "timeOfClosestApproach": "2026-12-27T03:55:52.960Z",
+      "missDistanceKm": 0.065,
+      "relativeSpeedKmS": 7.138,
+      "maximumProbability": 0.08295,
+      "dilutionThreshold": 0.018
+    },
+    {
+      "id": "789b23ef7f588cc7a396d10f",
+      "object1": {
+        "catalogId": "58788",
+        "name": "STARLINK-31185 [+]",
+        "dseDays": 2.386
+      },
+      "object2": {
+        "catalogId": "31305",
+        "name": "PEGASUS R/B [-]",
+        "dseDays": 2.32
+      },
+      "timeOfClosestApproach": "2026-12-22T16:44:31.752Z",
+      "missDistanceKm": 0.037,
+      "relativeSpeedKmS": 7.03,
+      "maximumProbability": 0.07913,
+      "dilutionThreshold": 0.01
+    },
+    {
+      "id": "54503a0f0e8804dab744465b",
+      "object1": {
+        "catalogId": "52373",
+        "name": "STARLINK-3550 [+]",
+        "dseDays": 5.581
+      },
+      "object2": {
+        "catalogId": "100407",
+        "name": "STARLINK-37983 [+]",
+        "dseDays": 5.785
+      },
+      "timeOfClosestApproach": "2026-12-26T04:31:27.152Z",
+      "missDistanceKm": 0.067,
+      "relativeSpeedKmS": 7.194,
+      "maximumProbability": 0.07817,
+      "dilutionThreshold": 0.018
+    },
+    {
+      "id": "c393005026bef77661b815ef",
+      "object1": {
+        "catalogId": "66932",
+        "name": "STARLINK-36177 [+]",
+        "dseDays": 5.199
+      },
+      "object2": {
+        "catalogId": "100486",
+        "name": "STARLINK-37999 [+]",
+        "dseDays": 4.343
+      },
+      "timeOfClosestApproach": "2026-12-24T19:37:54.148Z",
+      "missDistanceKm": 0.07,
+      "relativeSpeedKmS": 7.174,
+      "maximumProbability": 0.07232,
+      "dilutionThreshold": 0.019
+    },
+    {
+      "id": "0bd8b5308a08b755c970faac",
+      "object1": {
+        "catalogId": "43759",
+        "name": "SIRION PATHFINDER-2 [+]",
+        "dseDays": 2.355
+      },
+      "object2": {
+        "catalogId": "56780",
+        "name": "STARLINK-5963 [+]",
+        "dseDays": 2.491
+      },
+      "timeOfClosestApproach": "2026-12-22T21:34:18.688Z",
+      "missDistanceKm": 0.039,
+      "relativeSpeedKmS": 8.819,
+      "maximumProbability": 0.06585,
+      "dilutionThreshold": 0.011
+    },
+    {
+      "id": "2ca4ad4d2674c1712a9c7910",
+      "object1": {
+        "catalogId": "55771",
+        "name": "STARLINK-5591 [+]",
+        "dseDays": 5.445
+      },
+      "object2": {
+        "catalogId": "100010",
+        "name": "STARLINK-38045 [+]",
+        "dseDays": 5.634
+      },
+      "timeOfClosestApproach": "2026-12-25T12:13:04.787Z",
+      "missDistanceKm": 0.07,
+      "relativeSpeedKmS": 10.417,
+      "maximumProbability": 0.06337,
+      "dilutionThreshold": 0.022
+    },
+    {
+      "id": "9ab09db773e572711ca11940",
+      "object1": {
+        "catalogId": "58974",
+        "name": "STARLINK-31361 [+]",
+        "dseDays": 6.997
+      },
+      "object2": {
+        "catalogId": "100289",
+        "name": "STARLINK-37813 [+]",
+        "dseDays": 6.909
+      },
+      "timeOfClosestApproach": "2026-12-27T04:16:58.223Z",
+      "missDistanceKm": 0.072,
+      "relativeSpeedKmS": 11.763,
+      "maximumProbability": 0.05494,
       "dilutionThreshold": 0.025
+    },
+    {
+      "id": "bb2f48f51138f27cc3def9de",
+      "object1": {
+        "catalogId": "53017",
+        "name": "STARLINK-4281 [+]",
+        "dseDays": 4.377
+      },
+      "object2": {
+        "catalogId": "101246",
+        "name": "STARLINK-38213 [+]",
+        "dseDays": 4.377
+      },
+      "timeOfClosestApproach": "2026-12-24T23:02:56.269Z",
+      "missDistanceKm": 0.07,
+      "relativeSpeedKmS": 12.723,
+      "maximumProbability": 0.054,
+      "dilutionThreshold": 0.026
     }
   ]
 }
