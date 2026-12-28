@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "refreshedAt": "2026-10-02T14:57:29.687Z",
-  "newestElementEpoch": "2026-10-04T19:13:46.581Z",
-  "previousObjectCount": 35049,
-  "objectCount": 35791,
-  "added": 742,
-  "updated": 15894,
+  "refreshedAt": "2026-12-28T17:55:31.931Z",
+  "newestElementEpoch": "2026-12-28T19:43:56.781Z",
+  "previousObjectCount": 35791,
+  "objectCount": 36399,
+  "added": 608,
+  "updated": 16394,
   "rejected": 0,
   "rejectionReasons": {},
   "conjunctionCount": 25,
-  "conjunctionSnapshotId": "socrates-2026-10-02-3c4328845946"
+  "conjunctionSnapshotId": "socrates-2026-12-28-4c8359e99a9b"
 }
